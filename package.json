@@ -1,7 +1,7 @@
 {
   "name": "voxtakes-mcp",
-  "version": "0.1.0",
-  "description": "MCP server for the Voxtakes video-dubbing API (translate + dub + subtitles + per-line re-record, 9 languages). Stdio, zero deps.",
+  "version": "0.2.0",
+  "description": "MCP server for the Voxtakes developer API: video dubbing (8 languages, script gate, per-line re-record), speech synthesis (6 engines), voice clone/design library, music, sound effects and the episode lane. Stdio, zero deps.",
   "type": "module",
   "bin": { "voxtakes-mcp": "server.js" },
   "engines": { "node": ">=18" },
